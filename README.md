@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey 👋, This is Syed Fahmid Ahmed Siam.<br>A passionate CSE Student from your neighborhood!<br>🌱 I’m currently learning Branches of programming languages.<br><br>👯 I’m looking to collaborate on IoT based projects.<br><br>🤝 I’m looking for help with Cybersecurity.
+Hey 👋, This is Syed Fahmid Ahmed Siam.<br>A passionate CSE Student from your neighborhood!<br>🌱 I’m currently learning Branches of programming languages.<br>👯 I’m looking to collaborate on IoT based projects.<br>🤝 I’m looking for help with Cybersecurity.
 
 
 ## 🌐 Socials:
