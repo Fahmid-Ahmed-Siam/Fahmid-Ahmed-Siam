@@ -47,30 +47,33 @@
   <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
 </p>
 
-### 🗄️ Databases & Backend Technologies
 
+<h3>🗄️ Databases & Backend Technologies</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,firebase,dotnet&theme=dark" />
-  <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,dotnet&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" />
 </p>
 
-### 🔧 Tools & Technologies
 
+
+<h3>🔧 Tools & Technologies</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,arduino,raspberrypi&theme=dark" />
-  <img src="https://cdn.simpleicons.org/apache/D42029" height="48" />
-  <img src="https://cdn.simpleicons.org/trello/0052CC" height="48" />
+  <img src="https://skillicons.dev/icons?i=git,github,arduino,raspberrypi&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" height="48" />
 </p>
 
-### 🎨 Design & Engineering Tools
 
+
+<h3>🎨 Design & Engineering Tools</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=autocad,photoshop,illustrator,figma&theme=dark" />
-  <img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" height="48" />
-  <img src="https://cdn.simpleicons.org/adobeacrobatreader/EC1C24" height="48" />
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="48" />
+  <img src="https://skillicons.dev/icons?i=autocad,photoshop,illustrator,figma&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" height="48" />
+  <img src="https://img.shields.io/badge/Acrobat-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="48" />
 </p>
+
 
 ---
 
