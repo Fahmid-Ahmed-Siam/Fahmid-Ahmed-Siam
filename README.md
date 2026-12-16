@@ -73,9 +73,6 @@ Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobeph
 ### 📊 GitHub Statistics
 
 ![GitHub
-Stats](https://github-readme-stats.vercel.app/api?username=Fahmid-Ahmed-Siam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![GitHub
 Streak](https://streak-stats.demolab.com/?user=Fahmid-Ahmed-Siam&theme=tokyonight&hide_border=true)
 
 ![Top
