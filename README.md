@@ -1,6 +1,5 @@
 # 💫 About Me
 
--   🎓 Computer Science & Engineering Student at AIUB.
 -   💻 Interested in Software Development, Artificial Intelligence, and
     Systems Programming.
 -   🔌 Passionate about IoT and Embedded Systems.
