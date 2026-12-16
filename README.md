@@ -51,25 +51,25 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,firebase,dotnet&theme=dark" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/oracle/F80000" height="48" />
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="48" alt="Microsoft SQL Server" />
 </p>
 
 ### 🔧 Tools & Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,arduino,raspberrypi&theme=dark" />
-  <img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trello-026AA7?style=for-the-badge&logo=trello&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/apache/D42029" height="48" />
+  <img src="https://cdn.simpleicons.org/trello/0052CC" height="48" />
 </p>
 
 ### 🎨 Design & Engineering Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=autocad,photoshop,illustrator,figma&theme=dark" />
-  <img src="https://img.shields.io/badge/Adobe%20Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20Acrobat-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" height="48" />
+  <img src="https://cdn.simpleicons.org/adobeacrobatreader/EC1C24" height="48" />
+  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="48" />
 </p>
 
 ---
