@@ -72,34 +72,15 @@ Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobeph
 
 ### 📊 GitHub Statistics
 
-```{=html}
-<p align="left">
-```
-`<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fahmid-Ahmed-Siam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="left">
-```
-`<img width="49%" src="https://streak-stats.demolab.com/?user=Fahmid-Ahmed-Siam&theme=tokyonight&hide_border=true" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="left">
-```
-`<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fahmid-Ahmed-Siam&layout=compact&theme=tokyonight&hide_border=true" />`{=html}
-```{=html}
-</p>
-```
+![GitHub
+Stats](https://github-readme-stats.vercel.app/api?username=Fahmid-Ahmed-Siam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub
+Streak](https://streak-stats.demolab.com/?user=Fahmid-Ahmed-Siam&theme=tokyonight&hide_border=true)
+
+![Top
+Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fahmid-Ahmed-Siam&layout=compact&theme=tokyonight&hide_border=true)
 
 ------------------------------------------------------------------------
 
-```{=html}
-<p align="left">
-```
-`<i>`{=html}Building skills, one project at a time.`</i>`{=html}
-```{=html}
-</p>
-```
+*Building skills, one project at a time.*
