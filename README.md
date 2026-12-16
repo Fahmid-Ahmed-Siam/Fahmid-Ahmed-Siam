@@ -77,7 +77,6 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fahmid-Ahmed-Siam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=Fahmid-Ahmed-Siam&theme=tokyonight&hide_border=true" />
 </p>
 
